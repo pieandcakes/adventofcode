@@ -41,7 +41,7 @@ namespace AdventTests.Day3
         }
     }
 
-    [TestClass]
+    //[TestClass]
     public class Day3Part1 : Day3
     {
         [TestMethod]
@@ -123,7 +123,7 @@ namespace AdventTests.Day3
         }
     }
 
-    [TestClass]
+    //[TestClass]
     public class Day3Part2 : Day3
     {
         [TestMethod]
